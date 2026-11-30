@@ -1,9 +1,18 @@
 .music-controls {
-  position: absolute;
-  bottom: max(1rem, env(safe-area-inset-bottom));
+  --music-controls-button-size: min(
+    calc(15vh - 1.25rem),
+    calc((100vw - 3rem) / 4)
+  );
+
+  position: fixed;
+  bottom: 1vh;
   left: 50%;
   z-index: 2;
   display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  height: 15vh;
   padding: 0.5rem;
   border: 2px solid #fff;
   background: rgba(0, 0, 0, 0.85);
@@ -17,8 +26,8 @@
 
 .music-controls__button {
   display: block;
-  width: 4rem;
-  height: 4rem;
+  width: var(--music-controls-button-size);
+  height: var(--music-controls-button-size);
   padding: 0;
   border: 0;
   background: transparent;
@@ -43,10 +52,5 @@
 
   .music-controls__buttons {
     gap: 0.25rem;
-  }
-
-  .music-controls__button {
-    width: 3.125rem;
-    height: 3.125rem;
   }
 }

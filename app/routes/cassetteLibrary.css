@@ -6,7 +6,7 @@ body:has(.cassette-library) {
  
 .cassette-library {
     width: 100vw;
-    height: 100vh;
+    height: 83vh;
 }
 
 .cassette-library__loading {

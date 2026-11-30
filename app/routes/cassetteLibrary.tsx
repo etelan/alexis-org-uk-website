@@ -229,7 +229,7 @@ export default function App() {
       </div>
 
       <Canvas
-        camera={{ position: [0, 7, 0], fov: 60 }}
+        camera={{ position: [0, 5.5, 0], fov: 60 }}
         dpr={[1, 1.5]}
         frameloop="demand"
         gl={{ antialias: false, powerPreference: "high-performance" }}
