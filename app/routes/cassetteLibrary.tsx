@@ -3,6 +3,7 @@ import * as THREE from "three";
 import { Canvas, useLoader } from "@react-three/fiber";
 import { MapControls } from "@react-three/drei";
 import { BackButton } from "../components/back-button";
+import { MusicControls } from "../components/music-controls";
 import './cassetteLibrary.css'
 
 const W = 4.25 // x
@@ -108,6 +109,8 @@ const cassetteData = [
     flip: false,
   },
 ]
+
+const cassetteSonglist = cassetteData.map(({ title }) => title);
 
 // This creates our cassette texture from the image, with adjustable settings
 function createCassetteTexture(image: HTMLImageElement, offset: number = 0, faceRatio: number[] = [W, H], heightMult: number=1, flip: boolean = false, base: string='#cccccc') {
@@ -266,6 +269,11 @@ export default function App() {
           ))}
         </Suspense>
       </Canvas>
+      <MusicControls
+        songlist={cassetteSonglist}
+        currentSongIndex={0}
+        category="cassette"
+      />
     </div>
   );
 }

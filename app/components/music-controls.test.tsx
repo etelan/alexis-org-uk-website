@@ -2,7 +2,7 @@ import { fireEvent, render, screen } from "@testing-library/react";
 import { MusicControls } from "./music-controls";
 
 describe("MusicControls", () => {
-  test("shows the selected song, category, and inert controls", () => {
+  test("shows icon controls without track text", () => {
     render(
       <MusicControls
         songlist={["First song", "Second song"]}
@@ -11,18 +11,20 @@ describe("MusicControls", () => {
       />,
     );
 
-    expect(screen.getByText("Second song")).toBeInTheDocument();
-    expect(screen.getByText("CD")).toBeInTheDocument();
-    expect(screen.getByText("2 / 2")).toBeInTheDocument();
+    expect(screen.queryByText("Second song")).not.toBeInTheDocument();
+    expect(screen.queryByText("CD")).not.toBeInTheDocument();
+    expect(screen.queryByText("2 / 2")).not.toBeInTheDocument();
     expect(screen.getAllByRole("button")).toHaveLength(4);
     fireEvent.click(screen.getByRole("button", { name: "Play" }));
-    expect(screen.getByText("Second song")).toBeInTheDocument();
+    expect(screen.getAllByRole("button")).toHaveLength(4);
   });
 
-  test("handles an empty or out-of-range selection", () => {
+  test("retains the category as non-visible component metadata", () => {
     render(<MusicControls songlist={[]} currentSongIndex={0} category="vinyl" />);
 
-    expect(screen.getByText("No track selected")).toBeInTheDocument();
-    expect(screen.getByText("0 / 0")).toBeInTheDocument();
+    expect(screen.getByRole("region", { name: "Vinyl music controls" })).toHaveAttribute(
+      "data-category",
+      "vinyl",
+    );
   });
 });
