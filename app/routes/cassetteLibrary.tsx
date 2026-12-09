@@ -3,7 +3,7 @@ import * as THREE from "three";
 import { Canvas, useLoader } from "@react-three/fiber";
 import { MapControls } from "@react-three/drei";
 import { BackButton } from "../components/back-button";
-import { MusicControls } from "../components/music-controls";
+import MusicControls from "../components/music-controls";
 import './cassetteLibrary.css'
 
 const W = 4.25 // x

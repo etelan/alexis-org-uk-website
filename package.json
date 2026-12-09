@@ -63,6 +63,7 @@
 		"sharp@0.33.5": true,
 		"sharp@0.34.5": true,
 		"workerd@1.20251125.0": true,
-		"workerd@1.20260504.1": true
+		"workerd@1.20260504.1": true,
+		"@parcel/watcher@2.6.0": true
 	}
 }

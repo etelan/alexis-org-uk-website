@@ -1,56 +1,29 @@
 .music-controls {
-  --music-controls-button-size: min(
-    calc(15vh - 1.25rem),
-    calc((100vw - 3rem) / 4)
-  );
+    border: 2px solid #ccc;
+    width: fit-content;
 
-  position: fixed;
-  bottom: 1vh;
-  left: 50%;
-  z-index: 2;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-sizing: border-box;
-  height: 15vh;
-  padding: 0.5rem;
-  border: 2px solid #fff;
-  background: rgba(0, 0, 0, 0.85);
-  transform: translateX(-50%);
+    /* Center that :D */
+    position: fixed;
+    left: 50%;
+    transform: translateX(-50%);
+
+    /* Surrounding div stuff */
+    padding: 10px;
+    border: 1px solid #ccc;
 }
 
-.music-controls__buttons {
-  display: flex;
-  gap: 0.4rem;
+.music-controls .button-row {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    height: clamp(64px, 10vh, 120px);
+    gap: 1vh;
 }
 
-.music-controls__button {
-  display: block;
-  width: var(--music-controls-button-size);
-  height: var(--music-controls-button-size);
-  padding: 0;
-  border: 0;
-  background: transparent;
-  cursor: default;
+.music-controls .button-row .music-controls-button {
 }
 
-.music-controls__button img {
-  display: block;
-  width: 100%;
-  height: 100%;
+.music-controls .button-row .music-controls-button:active {
+    filter: invert(1);
 }
 
-.music-controls__button:focus-visible {
-  outline: 2px solid #00ff9d;
-  outline-offset: 3px;
-}
-
-@media (max-width: 480px) {
-  .music-controls {
-    padding: 0.4rem;
-  }
-
-  .music-controls__buttons {
-    gap: 0.25rem;
-  }
-}
