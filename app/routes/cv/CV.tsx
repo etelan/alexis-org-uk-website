@@ -1,6 +1,6 @@
-import { CursorPresence } from "../components/cursor-presence";
-import { BackButton } from "../components/back-button";
-import "../routes/cs.css";
+import { CursorPresence } from "../../components/cursor-presence";
+import { BackButton } from "../../components/back-button";
+import "./CV.css";
 import { useState, type MouseEvent } from "react";
 
 export default function CV() {

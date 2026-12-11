@@ -1,5 +1,5 @@
 import "./wii-menu.css";
-import { CursorPresence } from "../components/cursor-presence";
+import { CursorPresence } from "../../components/cursor-presence";
 import { getWiiMenuTileData } from "./wii-menu-links";
 import { useEffect, useState } from "react";
 

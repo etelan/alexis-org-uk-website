@@ -1,6 +1,6 @@
 import type { Route } from "./+types/home";
-import CassetteLibrary from "./cassetteLibrary";
-import WiiMenu from "../components/wii-menu";
+import CassetteLibrary from "./cassetteLibrary/cassetteLibrary";
+import WiiMenu from "./wii-menu/wii-menu";
 
 export function meta({}: Route.MetaArgs) {
 	return [
