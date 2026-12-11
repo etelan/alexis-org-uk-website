@@ -1,6 +1,6 @@
-import { Suspense, useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo} from "react";
 import * as THREE from "three";
-import { Canvas, useLoader } from "@react-three/fiber";
+import { useLoader } from "@react-three/fiber";
 import { cassetteRatios } from "./data/cassette-ratios";
 
 // This creates our cassette texture from the image, with adjustable settings
