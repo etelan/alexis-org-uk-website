@@ -3,13 +3,13 @@ import * as THREE from "three";
 import { Canvas, useLoader } from "@react-three/fiber";
 import { MapControls } from "@react-three/drei";
 
-import { BackButton } from "../../components/back-button";
+import BackButton from "../../components/back-button/back-button";
 import MusicControls from "../../components/cassette-components/music-controls/music-controls";
+import Cassette from "~/components/cassette-components/cassette";
 
-import { cassetteData } from "../../components/cassette-components/cassette-data";
+import { cassetteData } from "../../components/cassette-components/data/cassette-data";
 
 import './cassetteLibrary.css'
-import Cassette from "~/components/cassette-components/cassette";
 
 const lowResImageSRC = "/images/low_res/"
 

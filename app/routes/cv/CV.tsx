@@ -1,5 +1,5 @@
 import { CursorPresence } from "../../components/cursor-presence";
-import { BackButton } from "../../components/back-button";
+import BackButton from "../../components/back-button/back-button";
 import "./CV.css";
 import { useState, type MouseEvent } from "react";
 
