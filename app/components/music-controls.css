@@ -1,26 +1,33 @@
 .music-controls {
-    border: 2px solid #ccc;
-    width: fit-content;
-
-    /* Center that :D */
     position: fixed;
     left: 50%;
+    bottom: 2dvh;
     transform: translateX(-50%);
-
-    /* Surrounding div stuff */
-    padding: 10px;
-    border: 1px solid #ccc;
+    
+    width: fit-content;
+    box-sizing: border-box;
+    
+    max-height: 19dvh;
+    padding: 1dvh;
+    border: 2px solid #ccc;
 }
 
 .music-controls .button-row {
     display: flex;
-    flex-direction: row;
     align-items: center;
-    height: clamp(64px, 10vh, 120px);
-    gap: 1vh;
+    gap: 0.5rem;
 }
 
 .music-controls .button-row .music-controls-button {
+    height: 15dvh;
+    aspect-ratio: 1;
+    box-sizing: border-box;
+}
+
+.music-controls .button-row .music-controls-button img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
 }
 
 .music-controls .button-row .music-controls-button:active {
