@@ -237,6 +237,7 @@ export default function App() {
         <ambientLight intensity={1.5} />
 
         <MapControls
+          enableZoom={false}
           enableRotate={false}
           enableDamping={false}
           onChange={(e) => {
